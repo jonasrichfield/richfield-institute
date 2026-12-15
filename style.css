@@ -8,7 +8,7 @@ header,footer{background:var(--deep);color:#fff6e9}header{border-bottom:1px soli
 @media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#111f2c;--card:#172837;--ink:#fff1e0;--muted:#d3ccc1;--line:#7e6c58;--accent:#f0c499}.button{background:var(--gold);color:#10263b}#filters button[aria-pressed=true]{background:var(--gold);color:#10263b;border-color:var(--gold)}}
 
 /* Single wordmark in the header; the source artwork is displayed without its outer white margins. */
-.identity{display:block;position:relative;width:clamp(155px,23vw,224px);aspect-ratio:2.4;overflow:hidden;background:#fff;border-radius:4px;flex:none}
+.identity{display:block;position:relative;width:clamp(155px,23vw,224px);aspect-ratio:2.4;overflow:hidden;background:transparent;flex:none}
 .identity img{position:absolute;display:block;width:113.5%;max-width:none;height:auto;left:-6.75%;top:50%;transform:translateY(-50%)}
 .hero-inner{display:block;text-align:center;padding-block:clamp(3.4rem,7vw,6rem)}
 .hero-inner>div{max-width:54rem;margin-inline:auto}.hero .intro{margin-inline:auto}.hero .actions{justify-content:center}
