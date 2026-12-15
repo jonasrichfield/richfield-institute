@@ -4,4 +4,4 @@ Public education and community resources in English, Spanish, Haitian Creole, Fr
 
 Live site: https://jonasrichfield.github.io/richfield-institute/
 
-Run locally with `python -m http.server` and open the local server. GitHub Pages serves `main` from the repository root. Contributions are drafted on the site and submitted manually via GitHub Issues.
+Run locally with `python -m http.server` and open the local server. GitHub Pages serves `main` from the repository root. The contact form prepares editable email drafts addressed to contact@jonasrichfield.com. Visitors send the draft from their own email app; no message is stored or sent by GitHub Pages.
